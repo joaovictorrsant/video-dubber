@@ -1,0 +1,48 @@
+# Ambiente virtual
+venv/
+.env/
+.env.bak/
+
+# Cache e arquivos temporários Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.log
+
+# Config do editor
+.vscode/
+.idea/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de build
+dist/
+build/
+*.egg-info/
+
+# Saídas geradas
+*.wav
+*.mp3
+*.mp4
+*.mkv
+*.avi
+*.flac
+*.ogg
+
+# Áudios e vídeos temporários
+temp_audio.*
+dubbed_audio.*
+output_video.*
+
+# Arquivos do ffmpeg
+*.ts
+*.yuv
+
+# Outros temporários
+*.tmp
+*.temp
+*.bak
